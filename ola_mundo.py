@@ -1,2 +1,1 @@
-print("Olá, mundo")
-print("Seja Bem Vindo")
+print("Olá, mundo!")
